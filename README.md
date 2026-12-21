@@ -25,7 +25,7 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🟡 <a href="https://github.com/janmazon/pacman">Pac-Man</a> &nbsp;·&nbsp; <a href="https://janmazon.itch.io/pac-man-inky-blinky">🕹️ Play on Itch.io</a></h3>
+      <h3>🟡 <a href="https://github.com/janmazon/Pac-Man">Pac-Man</a> &nbsp;·&nbsp; <a href="https://janmazon.itch.io/pac-man-inky-blinky">🕹️ Play on Itch.io</a></h3>
       <p>Playable arcade recreation built in Python with <b>object-oriented architecture</b>, MLX graphics, JSON configuration, persistent highscores, and procedural levels powered by an external <code>A-Maze-ing</code> maze generator—packaged and deployed on Itch.io.</p>
       <p><code>Python</code> <code>OOP</code> <code>Graphics (MLX)</code> <code>Game Loop</code> <code>JSON</code></p>
     </td>
