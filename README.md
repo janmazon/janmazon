@@ -1,12 +1,12 @@
 <!-- Título animado -->
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=I'm+Janire+Camarero;Software+Developer;42+Student" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=7ED957&center=true&vCenter=true&width=500&lines=I'm+Janire+Camarero;Software+Developer;42+Student" alt="Typing SVG" />
 </h1>
 
 <br>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/janmazon/janmazon/main/arkanoid.gif" alt="Intro Arkanoid" width="600" />
+  <img src="https://raw.githubusercontent.com/janmazon/janmazon/main/Portada_GitHub.gif" alt="Janire Camarero - Loading New Stack" width="520" />
 </div>
 
 <br>
@@ -30,6 +30,13 @@
 ## 🚀 Featured Projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🟡 <a href="https://github.com/janmazon/pacman">Pac-Man</a></h3>
+      <p>Playable arcade recreation built in Python with <b>object-oriented architecture</b>, MLX graphics, JSON configuration, persistent highscores, and procedural levels powered by an external <code>A-Maze-ing</code> maze generator—packaged for deployment.</p>
+      <p><code>Python</code> <code>OOP</code> <code>Graphics (MLX)</code> <code>Game Loop</code> <code>JSON</code></p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/janmazon/Call_Me_Maybe">Call Me Maybe</a></h3>
@@ -139,6 +146,7 @@ Progress: [████████▒▒▒▒▒▒▒▒▒▒▒▒▒] 36%
       </td>
       <td align="center" valign="top">
         <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /><br>
+        <img src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white" alt="uv" /><br>
         <img src="https://img.shields.io/badge/Poetry-60A5FA?style=flat-square&logo=poetry&logoColor=white" alt="Poetry" /><br>
         <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" /><br>
         <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" />
