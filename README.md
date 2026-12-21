@@ -15,7 +15,7 @@
 
 ## 💫 About Me
 
-- 🎓 **Software Engineering Student at 42 Urduliz Bizkaia** (Level 4.77 | 36% Common Core)
+- 🎓 **Software Engineering Student at 42 Urduliz Bizkaia**
 - 🔄 **Background:** Transitioning into tech after 10+ years in high-pressure social and healthcare environments—bringing resilience, teamwork, and strict protocol discipline
 - 🐍 **Currently focused on:** C, Python, Concurrency, Networking & Applied AI
 - 🚀 **Currently building:** `RAG against the machine`
@@ -32,15 +32,15 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🟡 <a href="https://github.com/janmazon/pacman">Pac-Man</a></h3>
-      <p>Playable arcade recreation built in Python with <b>object-oriented architecture</b>, MLX graphics, JSON configuration, persistent highscores, and procedural levels powered by an external <code>A-Maze-ing</code> maze generator—packaged for deployment.</p>
+      <h3>🟡 <a href="https://github.com/janmazon/pacman">Pac-Man</a> &nbsp;·&nbsp; <a href="https://janmazon.itch.io/pac-man-inky-blinky">🕹️ Play on Itch.io</a></h3>
+      <p>Playable arcade recreation built in Python with <b>object-oriented architecture</b>, MLX graphics, JSON configuration, persistent highscores, and procedural levels powered by an external <code>A-Maze-ing</code> maze generator—packaged and deployed on Itch.io.</p>
       <p><code>Python</code> <code>OOP</code> <code>Graphics (MLX)</code> <code>Game Loop</code> <code>JSON</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/janmazon/Call_Me_Maybe">Call Me Maybe</a></h3>
-      <p>LLM function-calling engine translating natural language into typed tool calls using <b>constrained decoding</b> to guarantee valid JSON outputs with a small language model.</p>
+      <p>LLM function-calling engine translating natural language into typed tool calls using <b>constrained decoding</b> on <code>Qwen3-0.6B</code> to guarantee <b>100% valid JSON</b> outputs.</p>
       <p><code>Python</code> <code>LLMs</code> <code>Pydantic</code> <code>JSON</code></p>
     </td>
     <td width="50%" valign="top">
@@ -65,7 +65,7 @@
 
 <div align="center">
   <a href="https://github.com/janmazon?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories_→-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="All Repositories" />
+    <img src="https://img.shields.io/badge/Explore_All_Repositories_→-7ED957?style=for-the-badge&logo=github&logoColor=161b22" alt="All Repositories" />
   </a>
 </div>
 
@@ -141,7 +141,7 @@ Progress: [████████▒▒▒▒▒▒▒▒▒▒▒▒▒] 36%
       <td align="center" valign="top">
         <img src="https://img.shields.io/badge/Algorithms-FF6F00?style=flat-square&logo=jupyter&logoColor=white" alt="Algorithms" /><br>
         <img src="https://img.shields.io/badge/Concurrency-0052CC?style=flat-square&logoColor=white" alt="Concurrency" /><br>
-        <img src="https://img.shields.io/badge/LLMs_%26_RAG-8B5CF6?style=flat-square&logoColor=white" alt="LLMs and RAG" /><br>
+        <img src="https://img.shields.io/badge/LLMs_%26_RAG-7ED957?style=flat-square&logoColor=161b22" alt="LLMs and RAG" /><br>
         <img src="https://img.shields.io/badge/OOP-8A2BE2?style=flat-square&logoColor=white" alt="OOP" />
       </td>
       <td align="center" valign="top">
@@ -159,8 +159,8 @@ Progress: [████████▒▒▒▒▒▒▒▒▒▒▒▒▒] 36%
 
 ---
 
-## 📈 GitHub Stats
+## 📈 Top Languages
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=janmazon&theme=dark&hide_border=true&background=161b22&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=janmazon&layout=compact&theme=dark&hide_border=true&bg_color=161b22&title_color=7ED957&text_color=e6edf3" alt="Top Languages" />
 </div>
