@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="https://raw.githubusercontent.com/janmazon/janmazon/main/Portada_GitHub.gif" alt="Janire Camarero - Loading New Stack" width="520" />
+</div>
 
 <br>
 
