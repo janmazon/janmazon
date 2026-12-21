@@ -143,12 +143,12 @@ Progress: [████████▒▒▒▒▒▒▒▒▒▒▒▒▒] 36%
         <img src="https://img.shields.io/badge/Concurrency-0052CC?style=flat-square&logoColor=white" alt="Concurrency" /><br>
         <img src="https://img.shields.io/badge/LLMs_%26_RAG-7ED957?style=flat-square&logoColor=161b22" alt="LLMs and RAG" /><br>
         <img src="https://img.shields.io/badge/OOP-8A2BE2?style=flat-square&logoColor=white" alt="OOP" />
-      </td>
-      <td align="center" valign="top">
+<td align="center" valign="top">
         <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /><br>
         <img src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white" alt="uv" /><br>
         <img src="https://img.shields.io/badge/Poetry-60A5FA?style=flat-square&logo=poetry&logoColor=white" alt="Poetry" /><br>
         <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" /><br>
+        <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" /><br>
         <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" />
       </td>
     </tr>
